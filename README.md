@@ -1,63 +1,138 @@
-# Aditya Aneraye – Portfolio Website
+# Aditya Aneraye | Personal Portfolio
 
-A personal portfolio built with React, TypeScript, Vite, Express, Tailwind CSS, and Resend for contact-form email delivery.
+### Computer Science & Engineering Student | Developer | Tech Enthusiast
 
-## Requirements
+Welcome to my personal portfolio repository! This project showcases my technical skills, professional experience, projects, certifications, and achievements.
 
-- Node.js 20 or newer (Node.js 22 LTS is recommended)
-- npm
+🌐 **Live Portfolio:** https://aditya-portfolio-x7ep.onrender.com
 
-## Run locally
+---
 
-1. Open this project folder in VS Code.
-2. Install dependencies:
+## About Me
 
-   ```bash
-   npm install
-   ```
+I'm Aditya Aneraye, a Computer Science and Engineering student passionate about software development, problem-solving, and exploring emerging technologies.
 
-3. Copy `.env.example` to `.env` and add your Resend API key. Do not commit `.env` to GitHub.
-4. Start the development server:
+I enjoy building practical projects and continuously improving my technical skills.
 
-   ```bash
-   npm run dev
-   ```
+## Tech Stack
 
-5. Open `http://localhost:5000`.
+- **Frontend:** React, TypeScript, Vite
+- **Styling:** Tailwind CSS
+- **Backend:** Node.js, Express.js
+- **Email Integration:** Resend API
+- **Database:** Drizzle ORM / PostgreSQL configuration
+- **Version Control:** Git & GitHub
+- **Deployment:** Render
 
-On Windows PowerShell, if the `npm` PowerShell script is blocked, use `npm.cmd` instead:
+## Portfolio Features
 
-```powershell
-npm.cmd install
-npm.cmd run dev
+- Modern and responsive user interface
+- About Me section
+- Professional experience
+- Projects showcase
+- Certifications and achievements
+- Contact form with email integration
+- Developer profile links
+- Dark and light theme support
+
+## Project Structure
+
+```text
+Aditya-Portfolio/
+│
+├── client/
+├── server/
+├── shared/
+├── script/
+├── .gitignore
+├── package.json
+├── tsconfig.json
+├── vite.config.ts
+└── README.md
 ```
 
-## Verify and build
+## Run Locally
+
+### 1. Clone the repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+### 2. Navigate to the project
+
+```bash
+cd Aditya-Portfolio
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Configure environment variables
+
+Create a `.env` file in the root directory.
+
+```env
+RESEND_API_KEY=your_resend_api_key
+CONTACT_TO_EMAIL=your_email@gmail.com
+RESEND_FROM_EMAIL=Portfolio <onboarding@resend.dev>
+```
+
+Never commit your actual `.env` file or expose API keys.
+
+### 5. Start development server
+
+```bash
+npm run dev
+```
+
+### 6. Open in browser
+
+```text
+http://localhost:5000
+```
+
+## Build and Production
+
+Check the project:
 
 ```bash
 npm run check
+```
+
+Build:
+
+```bash
 npm run build
+```
+
+Start:
+
+```bash
 npm start
 ```
 
-The production server serves the Vite build and API from the same Express process. The host should provide a `PORT` environment variable.
+## Deployment
 
-## Deploy to Render
+This portfolio is deployed using Render.
 
-1. Push the project to a GitHub repository. Do not upload `.env`, `node_modules`, or `dist`.
-2. In Render, create a **Web Service** and connect the repository.
-3. Use these commands:
-   - Build command: `npm install && npm run check && npm run build`
-   - Start command: `npm start`
-4. Add environment variables in Render:
-   - `RESEND_API_KEY` – a newly generated Resend API key
-   - `CONTACT_TO_EMAIL` – the inbox where portfolio enquiries should arrive
-   - `RESEND_FROM_EMAIL` – a sender address on a domain verified in Resend
-5. Deploy and test `/api/health`, the portfolio page, resume link, and contact form.
+The production application serves the frontend and backend through the same Express application.
 
-## Important notes
+**Live Website:** https://aditya-portfolio-x7ep.onrender.com
 
-- The contact form requires a valid Resend API key and a sender domain verified in Resend for production delivery.
-- Contact messages and analytics currently use in-memory storage. They are not retained after the server restarts. Add a persistent database before relying on long-term message or analytics history.
-- Replace `client/public/resume.pdf` with your latest final resume before publishing if the existing PDF is outdated.
-- Review the personal details, education result, certificates, and achievement figures before making the site public.
+## Connect With Me
+
+- **Email:** adiyaaneraye111@gmail.com
+- **LinkedIn:** Add your LinkedIn profile URL
+- **GeeksforGeeks:** Add your GeeksforGeeks profile URL
+
+---
+
+### Thank You for Visiting!
+
+If you like my work, feel free to explore my portfolio and connect with me.
+
+⭐ Don't forget to star this repository!
