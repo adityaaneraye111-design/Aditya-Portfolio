@@ -126,8 +126,8 @@ The production application serves the frontend and backend through the same Expr
 ## Connect With Me
 
 - **Email:** adiyaaneraye111@gmail.com
-- **LinkedIn:** Add your LinkedIn profile URL
-- **GeeksforGeeks:** Add your GeeksforGeeks profile URL
+- **LinkedIn:** https://www.linkedin.com/in/aditya-aneraye/
+- **GeeksforGeeks:** https://www.geeksforgeeks.org/profile/adityaaneraye?tab=activity
 
 ---
 
