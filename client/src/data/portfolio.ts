@@ -202,7 +202,7 @@ export const projects: Project[] = [
       "Includes billing-related records as described in the project summary.",
     ],
     category: "software",
-    githubUrl: "https://github.com/adityaaneraye111-design?tab=repositories",
+    githubUrl: "https://github.com/adityaaneraye111-design/grocery-billing-system",
     demoUrl: "",
     imageUrl: "",
   },
