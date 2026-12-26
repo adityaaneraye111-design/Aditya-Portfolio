@@ -206,22 +206,80 @@ export const projects: Project[] = [
     demoUrl: "",
     imageUrl: "",
   },
-  {
-    id: "student-management-system",
-    title: "Student Management System",
-    description:
-      "A Java-based project for storing and managing student details such as names, student IDs, and marks, applying core Object-Oriented Programming concepts.",
-    technologies: ["Java", "Object-Oriented Programming (OOP)"],
-    highlights: [
-      "Stores and manages student records.",
-      "Uses classes, objects, and methods to organize the program.",
-      "Manages student details such as name, ID, and marks.",
-    ],
-    category: "software",
-    githubUrl: "https://github.com/adityaaneraye111-design?tab=repositories",
-    demoUrl: "",
-    imageUrl: "",
-  },
+ {
+  id: "automated-certificate-generation",
+  title: "Automated Certificate Generation & Distribution",
+  description:
+    "A Python-based automation system that generates personalized certificates using candidate registration data and automatically distributes them via email, reducing manual effort and streamlining certificate management.",
+  technologies: [
+    "Python",
+    "Microsoft Excel",
+    "Microsoft Word",
+    "Email Automation (SMTP)"
+  ],
+  highlights: [
+    "Automatically generates personalized certificates using candidate details.",
+    "Processes candidate registration and attendance data from Excel sheets.",
+    "Uses predefined Word templates to generate certificates.",
+    "Automatically distributes generated certificates through email.",
+    "Supports bulk certificate generation and organized certificate storage."
+  ],
+  category: "software",
+  githubUrl: "https://github.com/adityaaneraye111-design/Automated-Certificate-Generation-and-Distribution",
+  demoUrl: "",
+  imageUrl: "",
+},
+{
+  id: "personal-portfolio-website",
+  title: "Personal Portfolio Website",
+  description:
+    "A responsive personal portfolio website developed to showcase my technical skills, projects, certifications, achievements, and professional journey. Features a functional contact form with email integration and a deployed production environment.",
+  technologies: [
+    "React",
+    "TypeScript",
+    "Vite",
+    "Tailwind CSS",
+    "Node.js",
+    "Express.js",
+    "Resend Email API",
+    "Git & GitHub"
+  ],
+  highlights: [
+    "Developed a responsive and modern portfolio website.",
+    "Integrated frontend and backend functionality.",
+    "Implemented a working contact form using Resend Email API.",
+    "Configured backend email handling using Node.js and Express.js.",
+    "Deployed the application using Render.",
+    "Managed project source code and version control using GitHub."
+  ],
+  category: "web",
+  githubUrl: "https://github.com/adityaaneraye111-design/Aditya-Portfolio",
+  demoUrl: "https://aditya-portfolio-x7ep.onrender.com",
+  imageUrl: "",
+},
+{
+  id: "github-profile",
+  title: "GitHub Profile",
+  description:
+    "My GitHub profile showcases my coding journey, technical projects, repositories, and continuous learning in software development and programming.",
+  technologies: [
+    "GitHub",
+    "Git",
+    "Java",
+    "Python",
+    "Web Development"
+  ],
+  highlights: [
+    "Showcases my personal and academic projects.",
+    "Maintains repositories with source code and documentation.",
+    "Demonstrates practical implementation of programming concepts.",
+    "Highlights continuous learning and development activities."
+  ],
+  category: "software",
+  githubUrl: "https://github.com/adityaaneraye111-design",
+  demoUrl: "",
+  imageUrl: "",
+},
 ];
 
 /* =========================================================

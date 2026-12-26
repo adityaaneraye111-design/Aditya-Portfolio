@@ -98,7 +98,7 @@ export interface Project {
   description: string;
   technologies: string[];
   highlights: string[];
-  category: "software" | "design" | "both";
+ category: "software" | "design" | "both" | "web";
   demoUrl?: string;
   githubUrl?: string;
   imageUrl?: string;
